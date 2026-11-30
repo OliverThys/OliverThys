@@ -18,7 +18,6 @@ Le code est privé (données de santé).
 
 - [basketstats](https://github.com/OliverThys/basketstats) : statistiques de basket en direct, hors ligne puis synchronisées (FastAPI, React, PWA, event-sourcing)
 - [RBBC_SGBDproject](https://github.com/OliverThys/RBBC_SGBDproject) : gestion d'un club de basket (Node/Express, Prisma, React, TypeScript)
-- [MyNexus](https://github.com/OliverThys/MyNexus) : hub de productivité auto-hébergé (React, Express, Prisma, Docker)
 
 ## Outils
 
